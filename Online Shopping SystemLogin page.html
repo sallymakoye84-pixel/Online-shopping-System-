@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Secure Access</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">OmniShop</div>
+        <div>
+            <a href="home.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </div>
+    </nav>
+
+    <!-- Centered Login Box -->
+    <div class="form-box">
+        <h2>Account Login</h2>
+        <p style="color:#7f8c8d; margin-bottom: 20px; font-size: 14px;">Welcome back! Please enter your details to login.</p>
+        
+        <form action="dashboard.html" method="GET">
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" class="form-control" placeholder="name@example.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" class="form-control" placeholder="••••••••" required>
+            </div>
+
+            <button type="submit" class="btn">Sign In to Dashboard</button>
+        </form>
+
+        <div class="form-footer">
+            Don't have an account yet? <a href="register.html">Register here</a>
+        </div>
+    </div>
+
+</body>
+</html>

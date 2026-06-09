@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Client Terminal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">OmniShop Console</div>
+        <div>
+            <a href="home.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="home.html" style="color: #ff7675;">Logout</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        
+        <!-- Two Column Main Grid Layout -->
+        <div class="dashboard-grid">
+            
+            <!-- Left Side Panel Menu -->
+            <div class="sidebar">
+                <h3>Control Panel</h3>
+                <ul class="sidebar-menu">
+                    <li><a href="#" class="active">Overview Ledger</a></li>
+                    <li><a href="#">Commodity Inventory</a></li>
+                    <li><a href="#">Financial Reports</a></li>
+                    <li><a href="#">Account Settings</a></li>
+                </ul>
+            </div>
+
+            <!-- Right Side Live Workspace Data Displays -->
+            <div>
+                <h2>Operations Dashboard Report</h2>
+                
+                <!-- Quick Metric Counters Row -->
+                <div class="stat-row">
+                    <div class="stat-card">
+                        <h4>Total Purchased Items (BUY)</h4>
+                        <p>14 Transactions</p>
+                    </div>
+                    <div class="stat-card">
+                        <h4>Total Sold Commodities (SELL)</h4>
+                        <p>6 Transactions</p>
+                    </div>
+                    <div class="stat-card">
+                        <h4>Net System Valuation</h4>
+                        <p>$11,420.50</p>
+                    </div>
+                </div>
+
+                <!-- Transaction Audit Log Ledger Box Table View -->
+                <h3>Live System Transaction Records</h3>
+                <div style="overflow-x: auto; margin-top: 15px;">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Timestamp</th>
+                                <th>Operation Type</th>
+                                <th>Commodity Item</th>
+                                <th>Quantity Ordered</th>
+                                <th>Calculated Total Bill</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>14:24:10</td>
+                                <td style="color:#2ecc71; font-weight:bold;">BUY</td>
+                                <td>Enterprise Laptop</td>
+                                <td>2 Units</td>
+                                <td>$1,700.00</td>
+                            </tr>
+                            <tr>
+                                <td>11:15:45</td>
+                                <td style="color:#e74c3c; font-weight:bold;">SELL</td>
+                                <td>Wireless Headphones</td>
+                                <td>10 Units</td>
+                                <td>$790.00</td>
+                            </tr>
+                            <tr>
+                                <td>09:02:11</td>
+                                <td style="color:#2ecc71; font-weight:bold;">BUY</td>
+                                <td>Flagship Smartphone</td>
+                                <td>1 Unit</td>
+                                <td>$599.00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
